@@ -44,9 +44,10 @@
             <br><br>
 
             This page is divided into my progress per semester. I have been involved
-            in research at CMU since my sophomore year summer. 
+            in research at CMU since my sophomore year, and have continued until the end 
+            of my undergraduate journey. 
 
-            Read about what I did this fall below!
+            Read about my work below:
         </p>
     </div>
 
@@ -63,11 +64,18 @@
 
 <!-- ####################################### -->
 
+<div class="semester-navigation" aria-label="Semester navigation" hidden>
+    <button type="button" class="semester-previous" aria-label="Previous semester">&#8592;</button>
+    <span class="semester-status" aria-live="polite"></span>
+    <button type="button" class="semester-next" aria-label="Next semester">&#8594;</button>
+</div>
+
 <!-- Fall 2025 Work -->
+<div class="semester-panel" data-semester="Junior Fall 2025">
 
  <section class="junior-section">
     <div class="fall-junior">
-        <h2> Fall 2025 - Investigating Model Performance across Categories </h2>
+        <h2>Investigating Model Performance across Categories </h2>
         <p> Motivation:
             "Early experience with low-pass filtered images facilitates visual category learning in a neural network model"
             (Jinsi et al 2023). <br>
@@ -81,6 +89,7 @@
  <section class="introducing">
 
     <!-- Row 1 -->
+    <div class="intro-figures">
     <div class="item image-a">
         <img src="Photos/jinsietal.PNG" alt="Image A">
         <p> 
@@ -92,6 +101,17 @@
             (D): Blurring across color condition
             </i>
         </p>
+    </div>
+
+     <div class="text-b image-b">
+        <img src="Photos/paperresults.PNG" alt="Image B">
+        <p> 
+            <i>
+            (A): Model accuracy across grayscale colors <br>
+            (B): Model accuracy across color images
+            </i>
+        </p>
+    </div>
     </div>
 
 
@@ -133,15 +153,7 @@
     </div>
 
 
-     <div class="text-b image-b">
-        <img src="Photos/paperresults.PNG" alt="Image B">
-        <p> 
-            <i>
-            (A): Model accuracy across grayscale colors <br>
-            (B): Model accuracy across color images
-            </i>
-        </p>
-    </div>
+
 
 
 </section>
@@ -153,8 +165,7 @@
 <section class="mywork-grid">
 
     <div class="mytext-a">
-        <h2>My Work:</h2>
-        <br><br><br><br>
+        
         <p>
 
             There are six models from Jinsi et al. (2023): three trained on grayscale images 
@@ -258,14 +269,14 @@
 
 </section>
 
-<!-- Separation of Fall 2025 and Spring 2026-->
- 
-<div class = "horizontal-line"></div>
+</div><!-- End Fall 2025 -->
+
+<div class="semester-panel" data-semester="Junior Spring 2026">
 
 <!-- Title, Motivation -->
 <section class="junior-section">
     <div class="fall-junior">
-        <h2> Spring 2026 - Coming soon! </h2>
+        <h2> Finetuning Onto a Face Dataset </h2>
         <p> 
             Motivation: "VGGFace2: A dataset for recognising faces across pose and age" (Cao et al 2018) <br>
         </p>
@@ -275,17 +286,69 @@
             the question of <u> how well do models perform at the task of face
             recognition? </u> To answer this question, I will be fine-tuning the 
             previous ResNet-50 model trained on the Ecoset dataset onto the VGGface2 
-            dataset. </i>
-            <br><br><br>
+            dataset. 
+            <br><br>
+            I was also fortunate enough to present my work at Carnegie Mellon's Meeting
+            of the Minds research symposium at the end of this semester as well. Images
+            are at the bottom :)
+        
+        
+        </i>
         </p>
     </div>
  </section>
 
- <!-- Introducing VGGFace2 Dataset-->
+<!-- Spring 2026 image and text templates -->
+<section class="spring-templates" aria-label="Additional Spring 2026 research">
+    <!-- Template 1: add a figure here when an image is available. -->
+    <div class="spring-row image-left spring-introduction">
+        
+        <div class="spring-text">
+            <p> Face recognition is one of the most common yet sophisticated cognitive tasks
+                that humans do every day. It is a task that has evolved, as we look at many 
+                different features of a face to get different information. When we look at 
+                someone’s face, we are able to pick up a rich set of signals that tell us 
+                different things. For example, the color, shape, and orientation of a face 
+                can help us infer someone’s mood, identity, and emotional state. These all
+                make it essential for human survival; being able to detect these cues has 
+                made it possible for society to detect any danger and maintain social 
+                relationships.  
+            </p>
+        </div>
+    </div>
 
-<section class="vggface2-grid">
+    <!-- Template 2: replace the placeholder div with an img tag, then edit the caption and text. -->
+    <div class="spring-row image-left">
+        <figure class="spring-figure">
+            <img class="jang-tong-image" src="Photos/jangandtong.png" alt="Results from Jang and Tong on training with blur and face recognition">
+            <figcaption><i>Training with blur can enhance blur robustness for faces</i></figcaption>
+        </figure>
+        <div class="spring-text">
+            <p>To mention pre-existing literature on facial processing, it is widely
+                accepted that faces are holistcally processed. This means that features
+                on a face are looked at as a whole, rather than its individual parts. For 
+                instance, when you look at someone's face, you are not just looking at their
+                eyes, nose, or mouth; you look at its entirety by relying on spatial relationships. 
+                Additionally, we find that early visual experience is also necessary for 
+                holistic face processing. This was done by testing participants
+                that were deprived in visual experience (having congenital cataracts) 
+                (Le Grand et al. 2004). We can also model early visual experience through CNNs
+                by slowly incoporating blurring techniques. As shown on the figure on the left, 
+                human performance is most closely tied to a blurry-to-clear trained CNN. This means
+                that when the CNN is trained with developmental constraints, it matches to what we
+                expect for a human. </p>
+        </div>
+    </div>
+    
 
-    <div class="first-text">
+    <!-- VGGFace2 dataset background -->
+    <div class="spring-row image-left">
+    <figure class="spring-figure">
+        <img src="Photos/vggface2-example.png" alt="Examples of VGGFace2 subjects across different poses and ages">
+        <figcaption><i>Examples of subjects in dataset, displaying variation in pose (left)
+            and age (right)</i></figcaption>
+    </figure>
+    <div class="spring-text">
         <p>
             The VGGface2 dataset consists of over 3 million images among over 9 thousand
             participants. Each partipant has anywhere from 80 - 843 images, accounting for
@@ -304,30 +367,124 @@
 
         </p>
     </div>
-
-    <div class="faceImg-1">
-        <img src="Photos/vggface2-example.png" alt="Image 1">
-        <p align="center">
-            <i>Examples of subjects in dataset, displaying variation in pose (left)
-            and age (right)</i>
-        </p>
-
     </div>
 
-    
+    <!-- MY WORK FOR THIS SEMESTER BEGINS -->
 
- </section>
+    <!-- Template 4: full-width introduction to my work. -->
+    <div class="spring-row spring-separator">
+        
+        <div class="spring-text">
+            <p>We are curious how model performance would change if the model was fine-tuned.
+               We worked to finetune the last layer of the used ResNet50 CNN model from the
+               Jinsi. et al (2023) paper mentioned in the previous semester. 
+               This means changing Ecoset’s 565 outputs to VGGFace2’s 9,131.
+                <br><br>
+               Model performance is evaluated with the same pre-trained models as the previous semester - 
+               two color conditions (grayscale or color) and two blurring conditions (no blur or
+               linear blur, which is blur being incoporated in a linearly time span). 
 
+            </p>
+        </div>
+    </div>
 
+    <!-- Template 5: replace the placeholder div with an img tag, then edit the caption and text. -->
+    <div class="spring-row image-right">
+        <figure class="spring-figure">
+            <img class="modified-faces-image" src="Photos/modifiedfaces.png" alt="Face images modified for training conditions">
+            <figcaption><i>Image caption 5</i></figcaption>
+        </figure>
+        <div class="spring-text">
+            <p> Images were kept in color (top) or modified to grayscale (bottom) depending
+                on condition. The VGGFace2 training set was split into a training and validation
+                set by holding out 10% of training set images. Each batch size was 128, using
+                stochastic gradient descent for learning. Finally, we evaluated 10 trials of models,
+                that each had different weights to account for variability.
+            </p>
+        </div>
+    </div>
 
+    <!-- Template 6: replace the placeholder div with an img tag, then edit the caption and text. -->
+    <div class="spring-row image-right">
+        <figure class="spring-figure">
+            <img src="Photos/accuracyacrosscondition.png" alt="Validation accuracy across training conditions">
+            <figcaption><i>Image caption 6</i></figcaption>
+        </figure>
+        <div class="spring-text">
+            <p> We take the mean between each of the 10 models (40 total finetuned models) 
+                for their validation accuracy. These means were plotted over each epoch.
+                Across models with different training regimes, we do not observe a consistent effect
+                of blur regardless of color condition. Although there is also higher variability within the
+                performance of the grayscale models, color being at a slightly higher performance did not yield
+                a significant paired t-tests between color conditions. 
+                <br><br>
 
+                Blur learning advantages do not transfer from object 
+                recognition to face recognition. Low spatial frequency 
+                is thus not required for face recognition.
 
+            </p>
+        </div>
+    </div>
 
+    <div class="spring-photo-divider" aria-hidden="true"></div>
+    <div class="spring-text">
+        <p> Photos from CMU's Meeting of the Minds
+            poster session in May. Meeting of the Minds is the university-wide 
+            undergraduate research symposium held at the end of every spring semester. Thank you to
+            my mentor Maggie Henderson for assisting me through the process!
+        </p>
+    </div>
+    <div class="spring-photo-pair">
+        <figure class="spring-figure">
+            <img src="Photos/mom_poster.jpg" alt="Research poster">
+            <figcaption><i>My poster</i></figcaption>
+        </figure>
+        <figure class="spring-figure">
+            <img src="Photos/mom_action.jpg" alt="Research presentation">
+            <figcaption><i>Presenting in action!</i></figcaption>
+        </figure>
+    </div>
+</section>
 
+</div><!-- End Spring 2026 -->
 
+<div class="semester-panel" data-semester="Senior Fall 2026">
+    <section class="junior-section">
+        <div class="fall-junior">
+            <h2> Testing Model Alignment with an fMRI Encoding Model</h2>
+            <p> 
+             We have looked at model accuracy across developmentally-inspired models, but how 
+             might we compare model results to real human neural data? We can do this by extracting
+             model features from training, and fitting them onto an fMRI encoding model. 
+            </p>
+        </div>
+    </section>
+    <section class="spring-templates" aria-label="Fall 2026 research">
+        <div class="spring-text">
+            <p>Coming soon! 👀</p>
+        </div>
+    </section>
+</div><!-- End Fall 2026 -->
 
+<script>
+    const semesterPanels = Array.from(document.querySelectorAll('.semester-panel'));
+    const semesterNavigation = document.querySelector('.semester-navigation');
+    const semesterStatus = document.querySelector('.semester-status');
+    let currentSemester = 0;
 
+    function showSemester(index) {
+        currentSemester = (index + semesterPanels.length) % semesterPanels.length;
+        semesterPanels.forEach((panel, panelIndex) => {
+            panel.hidden = panelIndex !== currentSemester;
+        });
+        semesterStatus.textContent = semesterPanels[currentSemester].dataset.semester;
+    }
 
-  
+    document.querySelector('.semester-previous').addEventListener('click', () => showSemester(currentSemester - 1));
+    document.querySelector('.semester-next').addEventListener('click', () => showSemester(currentSemester + 1));
+    showSemester(0);
+    semesterNavigation.hidden = false;
+</script>
 </body>
 </html>

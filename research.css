@@ -198,3 +198,327 @@
     object-fit: contain;
     border-radius: 10px;
 }
+
+/* Semester sections: figures stay on the left and discussion on the right. */
+.junior-section {
+    padding: 40px 60px 10px;
+    text-align: center;
+}
+
+.fall-junior {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.introducing,
+.mywork-grid,
+.vggface2-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 36px 60px;
+    align-items: start;
+}
+
+.introducing {
+    grid-template-areas: "figures textA";
+    grid-template-rows: auto;
+    align-items: center;
+}
+
+.intro-figures {
+    grid-area: figures;
+    display: grid;
+    gap: 48px;
+    align-content: center;
+}
+
+.intro-figures .image-a,
+.intro-figures .image-b {
+    grid-area: auto;
+    min-width: 0;
+}
+
+.introducing .intro-figures img {
+    width: 85%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.intro-figures p {
+    margin: 16px 0 0;
+    line-height: 1.5;
+}
+
+.mywork-grid {
+    grid-template-areas: "mytextA myimage1" "mytextB myimage2" "mytextC myimage3";
+    margin-top: 60px;
+}
+
+.vggface2-grid {
+    grid-template-areas: "vggFaceImg1 firstText";
+}
+
+.text-a,
+.mytext-a,
+.mytext-b,
+.mytext-c,
+.first-text {
+    box-sizing: border-box;
+    padding: 28px 32px;
+    background: #f0f1eb;
+    border-radius: 12px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.mytext-a h2,
+.mytext-a p,
+.mytext-b p,
+.mytext-c p,
+.first-text p {
+    margin-top: 0;
+}
+
+.mytext-a p,
+.mytext-b p,
+.mytext-c p,
+.first-text p {
+    margin-bottom: 0;
+}
+
+.introducing img,
+.mywork-grid img,
+.vggface2-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    object-fit: contain;
+}
+
+.image-a p,
+.image-b p,
+.mywork-grid [class^="myimage-"] p,
+.faceImg-1 p {
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .research-section {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .junior-section {
+        padding: 32px 20px 0;
+    }
+
+    .introducing,
+    .mywork-grid,
+    .vggface2-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding: 28px 20px;
+    }
+
+    .introducing .intro-figures { order: 1; }
+    .introducing .text-a { order: 2; }
+    .mywork-grid .mytext-a { order: 1; }
+    .mywork-grid .myimage-1 { order: 2; }
+    .mywork-grid .mytext-b { order: 3; }
+    .mywork-grid .myimage-2 { order: 4; }
+    .mywork-grid .mytext-c { order: 5; }
+    .mywork-grid .myimage-3 { order: 6; }
+    .vggface2-grid .faceImg-1 { order: 1; }
+    .vggface2-grid .first-text { order: 2; }
+
+    .text-a,
+    .mytext-a,
+    .mytext-b,
+    .mytext-c,
+    .first-text {
+        padding: 22px;
+    }
+}
+
+/* In-page semester navigation */
+.semester-navigation:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 30px 20px 0;
+}
+
+.semester-navigation button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #aab4a8;
+    border-radius: 50%;
+    background: transparent;
+    color: #30332f;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.semester-navigation button:hover {
+    background: #e8ede6;
+}
+
+.semester-navigation button:focus-visible {
+    outline: 2px solid #506550;
+    outline-offset: 4px;
+}
+
+.semester-status {
+    min-width: 110px;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Spring research rows */
+.mywork-grid,
+.vggface2-grid {
+    align-items: center;
+}
+
+.spring-templates {
+    display: grid;
+    gap: 36px;
+    padding: 0 60px 40px;
+}
+
+.spring-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 60px;
+    align-items: center;
+}
+
+.spring-row.image-right .spring-figure {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.spring-row.image-right .spring-text {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.spring-figure {
+    margin: 0;
+    text-align: center;
+}
+
+.spring-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.spring-image-placeholder {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    border: 1px dashed #aab4a8;
+    border-radius: 10px;
+    color: #687568;
+    background: #f5f6f2;
+}
+
+.spring-figure figcaption {
+    margin-top: 1em;
+}
+
+.spring-text {
+    box-sizing: border-box;
+    padding: 28px 32px;
+    border-radius: 12px;
+    background: #f0f1eb;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.spring-text p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .spring-templates {
+        padding: 0 20px 28px;
+    }
+
+    .spring-row {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    .spring-text {
+        padding: 22px;
+    }
+}
+
+.spring-figure .jang-tong-image {
+    width: 75%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* Full-width introduction and work separator. */
+.spring-introduction .spring-text,
+.spring-separator .spring-text {
+    grid-column: 1 / -1;
+}
+
+/* Short dividers after the full-width Spring text boxes. */
+.spring-introduction::after,
+.spring-separator::before,
+.spring-separator::after {
+    content: "";
+    display: block;
+    grid-column: 1 / -1;
+    width: min(280px, 55%);
+    height: 1px;
+    margin: 0 auto;
+    background: #bdbdbd;
+}
+
+@media (max-width: 700px) {
+    .spring-introduction::after,
+    .spring-separator::before,
+    .spring-separator::after {
+        align-self: center;
+    }
+}
+
+.spring-figure .modified-faces-image {
+    width: 75%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.spring-photo-divider {
+    width: min(280px, 55%);
+    height: 1px;
+    margin: 0 auto;
+    background: #bdbdbd;
+}
+
+.spring-photo-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px;
+    align-items: start;
+}
+
+@media (max-width: 700px) {
+    .spring-photo-pair {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
