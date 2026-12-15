@@ -232,6 +232,14 @@ p + p {
   gap: 48px;
 }
 
+.club-divider {
+  width: min(280px, 55%);
+  height: 1px;
+  margin: 0 auto;
+  border: 0;
+  background: #bdbdbd;
+}
+
 .club-side {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);

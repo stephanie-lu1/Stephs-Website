@@ -23,29 +23,28 @@
 
 <section class="research-section">
     <div class = "research-text">
-        <h1>Current Research</h1>
+       
         <a href="https://www.hendersonneurolab.com/about/" target="_blank">
-            <h2>Henderson Lab</h2>
+            <h1>Henderson Lab</h1>
         </a>  
         <p>
             <i>May 2025 - Present<br><br>
             </i>
-            
-        
         </p>
 
         <br><br>
 
-        <p> My research interests are on the intersection of
-            human social cognition and artifical intelligence. 
+        <p class="research-introduction"> 
+            My research interests are at the intersection of
+            human social cognition and artificial intelligence. 
             Specifically, I am fascinated by how neural networks
             are able to learn complex tasks, such as facial recognition.
 
             <br><br>
 
             This page is divided into my progress per semester. I have been involved
-            in research at CMU since my sophomore year, and have continued until the end 
-            of my undergraduate journey. 
+            in research at CMU since my sophomore year, and have continued throughout
+            my undergraduate journey. 
 
             Read about my work below:
         </p>
@@ -53,7 +52,7 @@
 
 
     <div class = "research-image">
-        <img src="Photos/maggie lab.jpg" alt="Research photo">
+        <img src="Photos/lab_dinner.jpg" alt="Research photo">
     </div>
 </section>
 
@@ -71,7 +70,7 @@
 </div>
 
 <!-- Fall 2025 Work -->
-<div class="semester-panel" data-semester="Junior Fall 2025">
+<div class="semester-panel" data-semester="Junior Fall">
 
  <section class="junior-section">
     <div class="fall-junior">
@@ -122,10 +121,10 @@
             When humans are born, we have poor spatial acuity, color, and contrast sensitivity.
             As we develop, these visual traits improve.
             To account for this in model training, a blurring and grayscale condition were 
-            implemented onto images in the Ecoset dataset. Example images from the basic level categories 
-            “dog”, “fish”, “car”, “truck”, blurred at three example values for sigma. Note that larger sigma
+            applied to images in the Ecoset dataset. Example images from the categories 
+            “dog”, “fish”, “car”, and “truck” were blurred at three values for sigma. Note that larger sigma
             values give rise to blurrier images, while σ = 0 results in an intact, non-blurred image. 
-            Examples of the same images are shown for the (C) grayscale and (D) color conditions (Jinsi et al 2023)
+            Examples of the same images are shown for the (C) grayscale and (D) color conditions (Jinsi et al., 2023).
 
             <br><br>
 
@@ -138,25 +137,24 @@
             Clearly, we see that the effect of blur is dependent on color as well as other model
             training parameters. When color is present, learning may be based on that feature, instead
             of considering shape and texture. In past literature, it was found that CNNs are biased 
-            towards texture and less about shape, but humans have shown the converse (Gierhos et al 2023).
-            When it is in grayscale condition, texture and shape are considered more. 
+            towards texture rather than shape, but humans have shown the converse (Gierhos et al 2023).
+            In the grayscale condition, texture and shape are considered more. 
 
             <br><br>
 
             We should also consider some limitations for comparing human vision to neural network simulations.
-            When the CNN was trained, there are labels that provide supervision in training; it learns the 
-            ground truth during training. However, it was found in Elimas & Quinn (1994) that infants can distinguish
-            between visually-similar categories. Addtionally, in the dataset, there is only a limited number of
+            When the CNN was trained, labels provided supervision during training; the model learned the 
+            ground truth. However, it was found in Elimas & Quinn (1994) that infants can distinguish
+            between visually-similar categories. Additionally, in the dataset, there is only a limited number of
             viewing conditions that are presented even in the 5.5+ million images. Arguably, humans have had much
-            much more training data across their life, so there is a lack of generalization able to made. All 
+            more training data across their lives, so there is a lack of generalization that can be made. All 
             this is to say that we cannot perfectly compare humans and CNNs.
     </div>
 
 
-
-
-
 </section>
+
+<div class="spring-photo-divider" aria-hidden="true"></div>
 
 <!-- Fall 2025 My Work -->
 
@@ -164,23 +162,21 @@
 
 <section class="mywork-grid">
 
+    <div class="spring-photo-divider mywork-divider-1" aria-hidden="true"></div>
+    <div class="spring-photo-divider mywork-divider-2" aria-hidden="true"></div>
+
     <div class="mytext-a">
         
         <p>
-
             There are six models from Jinsi et al. (2023): three trained on grayscale images 
             (without blur, with linear blur, and with nonlinear blur) and three trained on color 
             images (without blur, with linear blur, and with nonlinear blur). I did not re-train 
-            them, I only took the pre-trained models and evaluated their performance over ten
+            them; I only took the pre-trained models and evaluated their performance over ten
             trials each. It is important to note that I also only took the maximum performance
             at a given time from each one of these trials from the validation training set. 
             That set me up to get one value per basic-level category for each model condition. 
             From there, I computed the mean accuracy from each model condition for each category. The
             models trained on the color conditions did perform the best, like the paper.
-
-
-            
-
         </p>
     </div>
 
@@ -190,19 +186,18 @@
         <p>
             Additionally, note that there is a discrepancy between the paper and my results. This 
             is where the limitation of using the maximum performance time point comes in. I only 
-            got one value where we can see in the paper, the accuracy is measured across all time 
+            obtained only one value, whereas the paper measures accuracy across all time 
             points per epoch (thus getting a curve). It is not a surprise that my accuracy values were 
             higher. 
         </p>
     </div>
 
 
-
     <div class="mytext-c">
         <p>
             From there, I separated the 565 basic-level categories into
             14 superordinate categories but then modified it to 15. (Figure A shows the initial 
-            14 catgories, but I added on another one when performing t-statistic calculation later).
+            14 categories, but I added on another one when performing the t-statistic calculations later).
             Some superordinate categories had more labels than others due to the nature of the dataset.
             I computed the same average accuracy across these categories to get the general idea on which
             categories the models were doing the best on. 
@@ -218,14 +213,13 @@
             <br><br>
 
             A few things to note include that my organization of superordinate categories was completely 
-            subjective. One category I was having issues with was the plants/foods categories - some plants
+            subjective. One category I was having issues with was the plants and foods categories - some plants
             can be classified as food, so which category would I put that in? I ended up breaking it down even 
-            further and adding a "plants as foods" category, which were the plants that could act as food items as well.
-             I am currently in the process of continuing to break 
-            down the superordinate categories even more - some things I have done are breaking "objects" (miscalleanous) 
-            into natural and artifical objects, dividing animals and tools by size, and sorting tools/utilities by 
-            complexity. Future work can continue this breakdown,
-            as well as having a second coder of the labels into categories.
+            further and adding a "plants as foods" category for plants that could act as food items as well.
+            I am currently in the process of continuing to break down the superordinate categories even more - 
+            some things I have done are breaking "objects" (miscellaneous) into natural and artificial objects, 
+            dividing animals and tools by size, and sorting tools/utilities by complexity. Future work can continue 
+            this breakdown, as well as having a second coder assign the labels to categories.
 
 
         </p>
@@ -238,8 +232,8 @@
         <img src="Photos/rawdata.png" alt="Image 1">
         <p align="center"> 
             <i>
-            For each condition, noted the model trial's performance for a basic-level category. 
-            Image includes man, house, car, woman categories. Non-linear blur model was excluded.
+            For each condition, I noted the model trial's performance for a basic-level category. 
+            The image includes the man, house, car, and woman categories. Non-linear blur model was excluded.
             </i>
         </p>
     </div>
@@ -271,36 +265,33 @@
 
 </div><!-- End Fall 2025 -->
 
-<div class="semester-panel" data-semester="Junior Spring 2026">
+<div class="semester-panel" data-semester="Junior Spring">
 
 <!-- Title, Motivation -->
 <section class="junior-section">
     <div class="fall-junior">
-        <h2> Finetuning Onto a Face Dataset </h2>
+        <h2> Fine-Tuning on a Face Dataset </h2>
         <p> 
             Motivation: "VGGFace2: A dataset for recognising faces across pose and age" (Cao et al 2018) <br>
         </p>
 
         <p align="center">
-            <i>One aspect of my interest of human social cognition + AI includes 
-            the question of <u> how well do models perform at the task of face
-            recognition? </u> To answer this question, I will be fine-tuning the 
-            previous ResNet-50 model trained on the Ecoset dataset onto the VGGface2 
+            <i>How well do models perform at the task of face
+            recognition?  To answer this question, I will be fine-tuning the 
+            previous ResNet-50 model trained on the Ecoset dataset on the VGGFace2 
             dataset. 
             <br><br>
             I was also fortunate enough to present my work at Carnegie Mellon's Meeting
-            of the Minds research symposium at the end of this semester as well. Images
+            of the Minds research symposium at the end of this semester. Images
             are at the bottom :)
-        
-        
         </i>
         </p>
     </div>
  </section>
 
-<!-- Spring 2026 image and text templates -->
+<!-- Spring 2026  -->
 <section class="spring-templates" aria-label="Additional Spring 2026 research">
-    <!-- Template 1: add a figure here when an image is available. -->
+    <!-- Motivation -->
     <div class="spring-row image-left spring-introduction">
         
         <div class="spring-text">
@@ -317,7 +308,7 @@
         </div>
     </div>
 
-    <!-- Template 2: replace the placeholder div with an img tag, then edit the caption and text. -->
+    <!-- Pre-existing literature -->
     <div class="spring-row image-left">
         <figure class="spring-figure">
             <img class="jang-tong-image" src="Photos/jangandtong.png" alt="Results from Jang and Tong on training with blur and face recognition">
@@ -325,17 +316,16 @@
         </figure>
         <div class="spring-text">
             <p>To mention pre-existing literature on facial processing, it is widely
-                accepted that faces are holistcally processed. This means that features
-                on a face are looked at as a whole, rather than its individual parts. For 
+                accepted that faces are holistically processed. This means that a face is viewed as a whole, rather than as individual parts. For 
                 instance, when you look at someone's face, you are not just looking at their
                 eyes, nose, or mouth; you look at its entirety by relying on spatial relationships. 
                 Additionally, we find that early visual experience is also necessary for 
                 holistic face processing. This was done by testing participants
-                that were deprived in visual experience (having congenital cataracts) 
+                who were deprived of visual experience (having congenital cataracts) 
                 (Le Grand et al. 2004). We can also model early visual experience through CNNs
-                by slowly incoporating blurring techniques. As shown on the figure on the left, 
+                by slowly incorporating blurring techniques. As shown in the figure on the left, 
                 human performance is most closely tied to a blurry-to-clear trained CNN. This means
-                that when the CNN is trained with developmental constraints, it matches to what we
+                that when the CNN is trained with developmental constraints, it matches what we
                 expect for a human. </p>
         </div>
     </div>
@@ -350,11 +340,11 @@
     </figure>
     <div class="spring-text">
         <p>
-            The VGGface2 dataset consists of over 3 million images among over 9 thousand
-            participants. Each partipant has anywhere from 80 - 843 images, accounting for
+            The VGGFace2 dataset consists of over 3 million images among over 9 thousand
+            participants. Each participant has anywhere from 80 - 843 images, accounting for
             variation in pose, age, illumination, and ethnicity. It is worth mentioning
             that the subjects in the dataset were only the ones who had a sufficient number
-            of imaegs of them available on Google Image Search; that is to say many of them
+            of images of them available on Google Image Search; that is to say many of them
             are celebrities/well known public figures.
 
             <br><br>
@@ -371,52 +361,55 @@
 
     <!-- MY WORK FOR THIS SEMESTER BEGINS -->
 
-    <!-- Template 4: full-width introduction to my work. -->
+    <!-- Curiousity -->
     <div class="spring-row spring-separator">
         
         <div class="spring-text">
-            <p>We are curious how model performance would change if the model was fine-tuned.
-               We worked to finetune the last layer of the used ResNet50 CNN model from the
-               Jinsi. et al (2023) paper mentioned in the previous semester. 
+            <p>
+
+               We are curious how model performance would change if the model was fine-tuned.
+               We worked to fine-tune the last layer of the ResNet-50 CNN model used in the
+               Jinsi et al. (2023) paper mentioned in the previous semester. 
                This means changing Ecoset’s 565 outputs to VGGFace2’s 9,131.
-                <br><br>
+               <br><br>
+
                Model performance is evaluated with the same pre-trained models as the previous semester - 
                two color conditions (grayscale or color) and two blurring conditions (no blur or
-               linear blur, which is blur being incoporated in a linearly time span). 
+               linear blur, which is blur being incorporated over a linear time span). 
 
             </p>
         </div>
     </div>
 
-    <!-- Template 5: replace the placeholder div with an img tag, then edit the caption and text. -->
+    <!-- Methodology -->
     <div class="spring-row image-right">
         <figure class="spring-figure">
             <img class="modified-faces-image" src="Photos/modifiedfaces.png" alt="Face images modified for training conditions">
-            <figcaption><i>Image caption 5</i></figcaption>
+            <figcaption><i>Example images of VGGFace2 faces, shown in color (top) and grayscale (bottom)</i></figcaption>
         </figure>
         <div class="spring-text">
             <p> Images were kept in color (top) or modified to grayscale (bottom) depending
-                on condition. The VGGFace2 training set was split into a training and validation
+                on the condition. The VGGFace2 training set was split into a training and validation
                 set by holding out 10% of training set images. Each batch size was 128, using
-                stochastic gradient descent for learning. Finally, we evaluated 10 trials of models,
-                that each had different weights to account for variability.
+                stochastic gradient descent for learning. Finally, we evaluated 10 model trials,
+                each of which had different weights to account for variability.
             </p>
         </div>
     </div>
 
-    <!-- Template 6: replace the placeholder div with an img tag, then edit the caption and text. -->
+    <!-- Results -->
     <div class="spring-row image-right">
         <figure class="spring-figure">
             <img src="Photos/accuracyacrosscondition.png" alt="Validation accuracy across training conditions">
-            <figcaption><i>Image caption 6</i></figcaption>
+            <figcaption><i>Model accuracy based on color condition</i></figcaption>
         </figure>
         <div class="spring-text">
-            <p> We take the mean between each of the 10 models (40 total finetuned models) 
+            <p> We take the mean between each of the 10 models (40 total fine-tuned models) 
                 for their validation accuracy. These means were plotted over each epoch.
                 Across models with different training regimes, we do not observe a consistent effect
                 of blur regardless of color condition. Although there is also higher variability within the
                 performance of the grayscale models, color being at a slightly higher performance did not yield
-                a significant paired t-tests between color conditions. 
+                a significant paired t-test between color conditions. 
                 <br><br>
 
                 Blur learning advantages do not transfer from object 
@@ -432,7 +425,7 @@
         <p> Photos from CMU's Meeting of the Minds
             poster session in May. Meeting of the Minds is the university-wide 
             undergraduate research symposium held at the end of every spring semester. Thank you to
-            my mentor Maggie Henderson for assisting me through the process!
+            my mentor Maggie Henderson for assisting me throughout the process!
         </p>
     </div>
     <div class="spring-photo-pair">
@@ -447,25 +440,204 @@
     </div>
 </section>
 
-</div><!-- End Spring 2026 -->
+</div>
 
-<div class="semester-panel" data-semester="Senior Fall 2026">
+<!-- Fall 2026 -->
+
+<div class="semester-panel" data-semester="Senior Fall">
     <section class="junior-section">
         <div class="fall-junior">
             <h2> Testing Model Alignment with an fMRI Encoding Model</h2>
             <p> 
              We have looked at model accuracy across developmentally-inspired models, but how 
              might we compare model results to real human neural data? We can do this by extracting
-             model features from training, and fitting them onto an fMRI encoding model. 
+             model features from training and fitting them onto an fMRI encoding model. 
             </p>
         </div>
     </section>
     <section class="spring-templates" aria-label="Fall 2026 research">
         <div class="spring-text">
-            <p>Coming soon! 👀</p>
+            <p> 
+               fMRI (Functional Magnetic Resonance Imaging) is a 
+               technique that measures changes in blood oxygen states
+               in a human brain, and divides the brain into voxels. 
+               Voxels allow us to deduce how strong a brain response is
+               to a certain stimulus.
+
+                <br><br>
+                
+               An fMRI encoding model is able to predict brain activity
+               from different features of some stimulus. Encoding goes
+               from a given stimulus to the brain activity itself. 
+               In our study, the stimuli are photographs that 8 subjects viewed while
+               undergoing fMRI. We show the same photographs to a neural network and
+               record the activations of its internal layers, and we set these as our
+               image features. Thus, each photograph has two sets of numbers
+               associated with it: 1. the brain response of the human subject and
+               2. the features extracted by the network. For each voxel, we compute
+               an R^2 value (coefficient of determination) to compare the model's
+               predicted response to a measured fMRI response.
+            </p>
+        </div>
+
+        <div class="spring-row image-left">
+            <figure class="spring-figure">
+                <img src="Photos/NSD_method.png" alt="Natural Scenes Dataset">
+                <figcaption><i>Outline of NSD methodology (image from Nature Neuroscience)</i></figcaption>
+            </figure>
+            <div class="spring-text">
+                <p>
+                    The dataset we are using for the encoding model is the NSD (Natural Scenes Dataset).
+                    The dataset consists of brain activity from 8 human subjects as they 
+                    view over 70,000 color natural scene images from the COCO database. 
+                    They were tasked with a continuous recognition task, which has them 
+                    report if they had seen an image at any point earlier in the experiment.
+
+                </p>
+            </div>
+        </div>
+
+        <div class="spring-row spring-full-width">
+            <div class="spring-text">
+                <p>
+                    Building on the pre-trained models we used in previous semesters,
+                    we can take these same models and run them through the encoding model. 
+                    For each model, we can then see how aligned they are with human-brain responses.
+                    So, our hypothesis is that for the face fine-tuned models, we may expect to 
+                    see a portion of the FFA (Fusiform Face Area) with stronger R^2 values, since
+                    the FFA is known for face recognition tasks. 
+
+                    <br><br>
+
+                    We have models that have been trained under different coloring
+                    and blurring conditions. We have 4: grayscale + no blur, grayscale + linear blur,
+                    color + no blur, and color + linear blur (please note I use BW (black and white) and
+                    grayscale interchangeably on this page). These are ResNet50 models. 
+                    One question we had this semester was whether a visual model becomes more predictive
+                    of the visual cortex when training begins with blurry images and moves to clear. 
+                    Recall that early human vision has less fine detail, so this is once again
+                    developmentally inspired. Examining whether that schedule changes the networks’ representations can help us
+                    understand which properties different features respond to.
+                </p>
+            </div>
+        </div>
+
+        <div class="spring-row spring-full-width">
+            <div class="spring-text">
+                <p>
+                    This semester was primarily spent adjusting previous code to extract
+                    features and then fit them properly. After this, I organized the encoding
+                    outputs by model and subject, with two model conditions across the 
+                    eight subjects. We plotted the R^2 across all voxels as a total
+                    measure for looking at predicted vs. measured responses for each subject and 
+                    condition.
+                </p>
+            </div>
+        </div>
+
+        <h3 class="research-subsection-divider">Results:</h3>
+
+        <div class="spring-row image-right">
+            <div class="performance-figures">
+                <figure class="spring-figure">
+                    <img src="Photos/bw_model_performance.png" alt="Grayscale model performance">
+                    <figcaption><i>Model performances under the grayscale conditions. </i></figcaption>
+                </figure>
+                <figure class="spring-figure">
+                    <img src="Photos/color_model_performance.png" alt="Color model performance">
+                    <figcaption><i>Model performances under the color conditions.</i></figcaption>
+                </figure>
+            </div>
+            <div class="spring-text">
+                <p>
+                    First, we can take a look at the mean R^2 across all voxels for
+                    the grayscale-trained models (top image). In the grayscale condition,
+                    encoding performance was highly similar between no blur and linear blur conditions. 
+                    Although model performance varied across subjects, 
+                    the differences between blur conditions were consistently small. 
+                    These findings suggest that introducing blur when images are grayscale
+                    does not alter the model's overall ability to predict neural responses 
+                    (mean diff: -0.0001 and p = 0.8492). 
+
+                    <br><br>
+
+                    However, when we look at the mean R^2 across all voxels for color-trained
+                    models, we notice something else (bottom image). The linear blur condition consistently has a higher R^2 value
+                    across all 8 subjects. This suggests that when color is present, there is
+                    a benefit to blur training for predicting fMRI responses (mean diff = 0.0032,
+                    p = 0.0001).
+                  </p>
+            </div>
+        </div>
+
+        <div class="spring-photo-divider" aria-hidden="true"></div>
+
+        <div class="spring-row image-left">
+            <figure class="spring-figure">
+                <img src="Photos/compare_to_base.png" alt="Comparison to the base model">
+                <figcaption><i>Mean R^2 differences across various ROIs compared to BW No Blur as a baseline</i></figcaption>
+            </figure>
+            <div class="spring-text">
+                <p>
+                    We are also curious what this means for specific ROIs (regions of interest).
+                    The brain is divided into different ROIs, each of which may be responsible for 
+                    different functions. The ROIs that we are interested in here are the FFA,
+                    V1 - V4, OFA, OWFA, and other neighboring regions. 
+
+                    <br><br>
+
+                    Taking the grayscale no blur condition as our "control", I calculate the difference in mean
+                    R^2 between each model and this baseline. Positive values indicate
+                    better prediction than the control. Similar to the graphs above, the two grayscale
+                    models performed around the same across regions, while the color models showed
+                    a higher mean R^2. Once again, the model trained with color and linear blur shows
+                    the highest mean R^2 in every region; its largest difference over the control is
+                    actually in the FFA as well!
+
+                </p>
+            </div>
+        </div>
+
+        <div class="spring-photo-divider" aria-hidden="true"></div>
+
+        <div class="spring-row image-right">
+            <div class="comparison-figures">
+                <figure class="spring-figure">
+                    <img src="Photos/color_no_blur_vs_base.png" alt="Color model without blur compared to the base model">
+                    <figcaption><i>Comparing R^2 differences between color no blur and grayscale no blur.</i></figcaption>
+                </figure>
+                <figure class="spring-figure">
+                    <img src="Photos/color_linear_blur_vs_base.png" alt="Color model with linear blur compared to the base model">
+                    <figcaption><i>Comparing R^2 differences between color linear blur and grayscale no blur.</i></figcaption>
+                </figure>
+            </div>
+            <div class="spring-text">
+                <p>
+                   Finally, we used software called PyCortex to visually map out the differences.
+                   We are once again using grayscale no blur as the baseline.
+                   Red indicates higher R^2 than the baseline, blue indicates
+                   a lower R^2, and white indicates little difference. 
+                   The color linear blur model shows higher differences than
+                   the color no blur model, with visible gains around V1 and the FFA.
+                   Prediction gains can also vary across locations within the same
+                   visual region.
+                </p>
+            </div>
         </div>
     </section>
-</div><!-- End Fall 2026 -->
+</div>
+
+<!-- Spring 2027 -->
+
+<div class="semester-panel" data-semester="Senior Spring">
+    <section class="junior-section">
+        <div class="fall-junior">
+            <h2>Coming soon! 👀</h2>
+        </div>
+    </section>
+</div>
+
+<!-- End Spring 2027 -->
 
 <script>
     const semesterPanels = Array.from(document.querySelectorAll('.semester-panel'));
@@ -479,11 +651,24 @@
             panel.hidden = panelIndex !== currentSemester;
         });
         semesterStatus.textContent = semesterPanels[currentSemester].dataset.semester;
+        try {
+            sessionStorage.setItem('researchSemester', semesterStatus.textContent);
+        } catch (error) {
+            // Navigation still works if browser storage is unavailable.
+        }
     }
+
+    let savedSemester = null;
+    try {
+        savedSemester = sessionStorage.getItem('researchSemester');
+    } catch (error) {
+        // Default to the first semester if browser storage is unavailable.
+    }
+    const savedSemesterIndex = semesterPanels.findIndex(panel => panel.dataset.semester === savedSemester);
 
     document.querySelector('.semester-previous').addEventListener('click', () => showSemester(currentSemester - 1));
     document.querySelector('.semester-next').addEventListener('click', () => showSemester(currentSemester + 1));
-    showSemester(0);
+    showSemester(savedSemesterIndex >= 0 ? savedSemesterIndex : 0);
     semesterNavigation.hidden = false;
 </script>
 </body>
